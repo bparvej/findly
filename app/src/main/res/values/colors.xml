@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4A90E2</color>
+    <color name="primary_dark">#2C5282</color>
+    <color name="primary_light">#7EB6FF</color>
+    <color name="accent">#FF9F1C</color>
+    <color name="accent_gold">#FFD166</color>
+
+    <color name="bg_fantasy_top">#1A237E</color>
+    <color name="bg_fantasy_bottom">#0D47A1</color>
+    <color name="card_bg">#2196F3</color>
+    <color name="card_surface">#FFFFFF</color>
+
+    <color name="text_primary">#2D3748</color>
+    <color name="text_secondary">#718096</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_gold">#FFF176</color>
+
+    <color name="circle_correct">#00E676</color>
+    <color name="circle_hint">#FFEA00</color>
+    <color name="circle_wrong">#FF1744</color>
+
+    <color name="world_forest">#2E7D32</color>
+    <color name="world_kingdom">#6A1B9A</color>
+    <color name="world_candy">#D81B60</color>
+    <color name="world_underwater">#00838F</color>
+    <color name="world_adventure">#E65100</color>
+    <color name="world_dreamland">#4527A0</color>
+</resources>

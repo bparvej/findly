@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 33,
+  "worldId": 2,
+  "title": "Fantasy Kingdom",
+  "imageLeft": "level_033_original",
+  "imageRight": "level_033_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.46, "y": 0.23, "radius": 0.05 },
+    { "id": 2, "x": 0.64, "y": 0.56, "radius": 0.05 },
+    { "id": 3, "x": 0.52, "y": 0.74, "radius": 0.05 },
+    { "id": 4, "x": 0.77, "y": 0.38, "radius": 0.05 },
+    { "id": 5, "x": 0.31, "y": 0.88, "radius": 0.05 }
+  ]
+}

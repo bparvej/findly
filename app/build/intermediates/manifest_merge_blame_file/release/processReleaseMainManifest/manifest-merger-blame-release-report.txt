@@ -1,0 +1,165 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.bparvej.findly"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.VIBRATE" />
+11-->F:\repo\findly\app\src\main\AndroidManifest.xml:4:5-66
+11-->F:\repo\findly\app\src\main\AndroidManifest.xml:4:22-63
+12
+13    <permission
+13-->[androidx.core:core:1.9.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\93d2d21d389fda3d8e4945e21aff6689\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.bparvej.findly.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.9.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\93d2d21d389fda3d8e4945e21aff6689\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.9.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\93d2d21d389fda3d8e4945e21aff6689\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.bparvej.findly.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.9.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\93d2d21d389fda3d8e4945e21aff6689\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.9.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\93d2d21d389fda3d8e4945e21aff6689\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->F:\repo\findly\app\src\main\AndroidManifest.xml:6:5-39:19
+20        android:name="com.bparvej.findly.FindlyApplication"
+20-->F:\repo\findly\app\src\main\AndroidManifest.xml:7:9-42
+21        android:allowBackup="true"
+21-->F:\repo\findly\app\src\main\AndroidManifest.xml:8:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.9.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\93d2d21d389fda3d8e4945e21aff6689\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+23        android:extractNativeLibs="false"
+24        android:icon="@mipmap/ic_launcher"
+24-->F:\repo\findly\app\src\main\AndroidManifest.xml:9:9-43
+25        android:label="@string/app_name"
+25-->F:\repo\findly\app\src\main\AndroidManifest.xml:10:9-41
+26        android:roundIcon="@mipmap/ic_launcher_round"
+26-->F:\repo\findly\app\src\main\AndroidManifest.xml:11:9-54
+27        android:supportsRtl="true"
+27-->F:\repo\findly\app\src\main\AndroidManifest.xml:12:9-35
+28        android:theme="@style/Theme.Findly" >
+28-->F:\repo\findly\app\src\main\AndroidManifest.xml:13:9-44
+29        <activity
+29-->F:\repo\findly\app\src\main\AndroidManifest.xml:15:9-25:20
+30            android:name="com.bparvej.findly.activities.MainActivity"
+30-->F:\repo\findly\app\src\main\AndroidManifest.xml:16:13-52
+31            android:exported="true"
+31-->F:\repo\findly\app\src\main\AndroidManifest.xml:17:13-36
+32            android:launchMode="singleTop"
+32-->F:\repo\findly\app\src\main\AndroidManifest.xml:18:13-43
+33            android:screenOrientation="unspecified"
+33-->F:\repo\findly\app\src\main\AndroidManifest.xml:19:13-52
+34            android:theme="@style/Theme.Findly" >
+34-->F:\repo\findly\app\src\main\AndroidManifest.xml:20:13-48
+35            <intent-filter>
+35-->F:\repo\findly\app\src\main\AndroidManifest.xml:21:13-24:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->F:\repo\findly\app\src\main\AndroidManifest.xml:22:17-69
+36-->F:\repo\findly\app\src\main\AndroidManifest.xml:22:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->F:\repo\findly\app\src\main\AndroidManifest.xml:23:17-77
+38-->F:\repo\findly\app\src\main\AndroidManifest.xml:23:27-74
+39            </intent-filter>
+40        </activity>
+41        <activity
+41-->F:\repo\findly\app\src\main\AndroidManifest.xml:27:9-31:63
+42            android:name="com.bparvej.findly.activities.GameplayActivity"
+42-->F:\repo\findly\app\src\main\AndroidManifest.xml:28:13-56
+43            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"
+43-->F:\repo\findly\app\src\main\AndroidManifest.xml:30:13-106
+44            android:exported="false"
+44-->F:\repo\findly\app\src\main\AndroidManifest.xml:29:13-37
+45            android:theme="@style/Theme.Findly.NoActionBar" />
+45-->F:\repo\findly\app\src\main\AndroidManifest.xml:31:13-60
+46        <activity
+46-->F:\repo\findly\app\src\main\AndroidManifest.xml:33:9-37:63
+47            android:name="com.bparvej.findly.activities.DailyChallengeActivity"
+47-->F:\repo\findly\app\src\main\AndroidManifest.xml:34:13-62
+48            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"
+48-->F:\repo\findly\app\src\main\AndroidManifest.xml:36:13-106
+49            android:exported="false"
+49-->F:\repo\findly\app\src\main\AndroidManifest.xml:35:13-37
+50            android:theme="@style/Theme.Findly.NoActionBar" />
+50-->F:\repo\findly\app\src\main\AndroidManifest.xml:37:13-60
+51
+52        <service
+52-->[androidx.room:room-runtime:2.6.1] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\deac55388bbc61305254a66404db6405\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+53            android:name="androidx.room.MultiInstanceInvalidationService"
+53-->[androidx.room:room-runtime:2.6.1] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\deac55388bbc61305254a66404db6405\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+54            android:directBootAware="true"
+54-->[androidx.room:room-runtime:2.6.1] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\deac55388bbc61305254a66404db6405\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+55            android:exported="false" />
+55-->[androidx.room:room-runtime:2.6.1] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\deac55388bbc61305254a66404db6405\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+56
+57        <provider
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\42a329589242a6ab629327b0dbae77d7\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+58            android:name="androidx.startup.InitializationProvider"
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\42a329589242a6ab629327b0dbae77d7\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+59            android:authorities="com.bparvej.findly.androidx-startup"
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\42a329589242a6ab629327b0dbae77d7\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+60            android:exported="false" >
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\42a329589242a6ab629327b0dbae77d7\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+61            <meta-data
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\42a329589242a6ab629327b0dbae77d7\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\42a329589242a6ab629327b0dbae77d7\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+63                android:value="androidx.startup" />
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\42a329589242a6ab629327b0dbae77d7\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\c5281b65f98bc3c5df6eb2687e90d306\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+65-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\c5281b65f98bc3c5df6eb2687e90d306\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+66                android:value="androidx.startup" />
+66-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\c5281b65f98bc3c5df6eb2687e90d306\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+67            <meta-data
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+69                android:value="androidx.startup" />
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+70        </provider>
+71
+72        <receiver
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+73            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+74            android:directBootAware="false"
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+75            android:enabled="true"
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+76            android:exported="true"
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+77            android:permission="android.permission.DUMP" >
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+78            <intent-filter>
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+79                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+80            </intent-filter>
+81            <intent-filter>
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+82                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+83            </intent-filter>
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+85                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+88                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\bParvej\.gradle\caches\8.11.1\transforms\57de5f9d3c57687d8283745f45cb8359\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+89            </intent-filter>
+90        </receiver>
+91    </application>
+92
+93</manifest>

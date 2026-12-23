@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 913,
+  "worldId": 1,
+  "title": "Daily Challenge #13",
+  "imageLeft": "daily_013_original",
+  "imageRight": "daily_013_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.4, "y": 0.62, "radius": 0.05 },
+    { "id": 2, "x": 0.83, "y": 0.49, "radius": 0.05 },
+    { "id": 3, "x": 0.76, "y": 0.77, "radius": 0.05 },
+    { "id": 4, "x": 0.94, "y": 0.37, "radius": 0.05 },
+    { "id": 5, "x": 0.18, "y": 0.81, "radius": 0.05 }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 13,
+  "worldId": 1,
+  "title": "Magical Forest",
+  "imageLeft": "level_013_original",
+  "imageRight": "level_013_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.56, "y": 0.43, "radius": 0.05 },
+    { "id": 2, "x": 0.84, "y": 0.76, "radius": 0.05 },
+    { "id": 3, "x": 0.57, "y": 0.89, "radius": 0.05 },
+    { "id": 4, "x": 0.72, "y": 0.18, "radius": 0.05 },
+    { "id": 5, "x": 0.11, "y": 0.88, "radius": 0.05 }
+  ]
+}

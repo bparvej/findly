@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_fragment_world_selection.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/fragment_world_selection.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_dialog_level_complete.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/dialog_level_complete.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_fragment_settings.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_dialog_pause.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/dialog_pause.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_activity_daily_challenge.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/activity_daily_challenge.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_activity_gameplay.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/activity_gameplay.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_item_world.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/item_world.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_fragment_level_selection.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/fragment_level_selection.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_fragment_home.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_dialog_game_over.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/dialog_game_over.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_item_level.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/item_level.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/layout_activity_main.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-release-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.bparvej.findly.app-main-36:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

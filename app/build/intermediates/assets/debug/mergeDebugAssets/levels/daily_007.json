@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 907,
+  "worldId": 1,
+  "title": "Daily Challenge #7",
+  "imageLeft": "daily_007_original",
+  "imageRight": "daily_007_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.55, "y": 0.48, "radius": 0.05 },
+    { "id": 2, "x": 0.77, "y": 0.51, "radius": 0.05 },
+    { "id": 3, "x": 0.64, "y": 0.83, "radius": 0.05 },
+    { "id": 4, "x": 0.76, "y": 0.43, "radius": 0.05 },
+    { "id": 5, "x": 0.32, "y": 0.84, "radius": 0.05 }
+  ]
+}

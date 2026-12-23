@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 924,
+  "worldId": 1,
+  "title": "Daily Challenge #24",
+  "imageLeft": "daily_024_original",
+  "imageRight": "daily_024_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.5, "y": 0.41, "radius": 0.05 },
+    { "id": 2, "x": 0.84, "y": 0.72, "radius": 0.05 },
+    { "id": 3, "x": 0.38, "y": 0.86, "radius": 0.05 },
+    { "id": 4, "x": 0.87, "y": 0.41, "radius": 0.05 },
+    { "id": 5, "x": 0.34, "y": 0.83, "radius": 0.05 }
+  ]
+}

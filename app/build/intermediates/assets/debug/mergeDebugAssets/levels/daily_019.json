@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 919,
+  "worldId": 1,
+  "title": "Daily Challenge #19",
+  "imageLeft": "daily_019_original",
+  "imageRight": "daily_019_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.25, "y": 0.36, "radius": 0.05 },
+    { "id": 2, "x": 0.89, "y": 0.47, "radius": 0.05 },
+    { "id": 3, "x": 0.43, "y": 0.71, "radius": 0.05 },
+    { "id": 4, "x": 0.92, "y": 0.31, "radius": 0.05 },
+    { "id": 5, "x": 0.29, "y": 0.93, "radius": 0.05 }
+  ]
+}

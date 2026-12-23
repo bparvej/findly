@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 49,
+  "worldId": 3,
+  "title": "Candy Land",
+  "imageLeft": "level_049_original",
+  "imageRight": "level_049_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.58, "y": 0.39, "radius": 0.05 },
+    { "id": 2, "x": 0.62, "y": 0.58, "radius": 0.05 },
+    { "id": 3, "x": 0.81, "y": 0.67, "radius": 0.05 },
+    { "id": 4, "x": 0.91, "y": 0.34, "radius": 0.05 },
+    { "id": 5, "x": 0.23, "y": 0.84, "radius": 0.05 }
+  ]
+}

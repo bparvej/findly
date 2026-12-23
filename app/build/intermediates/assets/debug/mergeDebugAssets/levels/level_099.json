@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 99,
+  "worldId": 6,
+  "title": "Dreamland",
+  "imageLeft": "level_099_original",
+  "imageRight": "level_099_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.58, "y": 0.29, "radius": 0.05 },
+    { "id": 2, "x": 0.82, "y": 0.53, "radius": 0.05 },
+    { "id": 3, "x": 0.41, "y": 0.67, "radius": 0.05 },
+    { "id": 4, "x": 0.91, "y": 0.34, "radius": 0.05 },
+    { "id": 5, "x": 0.13, "y": 0.94, "radius": 0.05 }
+  ]
+}

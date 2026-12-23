@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Two Picture Cards -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,30 h30 v36 h-30 z" />
+    <path
+        android:fillColor="#4A90E2"
+        android:pathData="M27,33 h24 v30 h-24 z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 h30 v36 h-30 z" />
+    <path
+        android:fillColor="#FF9F1C"
+        android:pathData="M57,33 h24 v30 h-24 z" />
+
+    <!-- Magnifying Glass -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD166"
+        android:strokeWidth="5"
+        android:pathData="M54,48 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0" />
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M68,62 L82,76 L76,82 L62,68 Z" />
+</vector>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.bparvej.findly.CoinManagerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-23T05:43:11" hostname="DESKTOP-NFP59FO" time="0.002">
+<testsuite name="com.bparvej.findly.CoinManagerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-23T07:54:34" hostname="DESKTOP-NFP59FO" time="0.002">
   <properties/>
   <testcase name="testAddCoins" classname="com.bparvej.findly.CoinManagerTest" time="0.002"/>
   <testcase name="testAffordAndDeductHintCoins" classname="com.bparvej.findly.CoinManagerTest" time="0.0"/>

@@ -5,6 +5,7 @@ import android.graphics.Bitmap;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
+import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -36,9 +37,10 @@ public class GameplayActivity extends AppCompatActivity implements GameEngine.Ga
 
     private TextView tvLevelTitle;
     private TextView tvWorldTitle;
-    private TextView tvFoundCount;
-    private TextView tvMistakesCount;
     private TextView tvCoins;
+
+    private ImageView[] slotViews;
+    private ImageView[] heartViews;
 
     private Bitmap originalBitmap;
     private Bitmap modifiedBitmap;
@@ -62,10 +64,22 @@ public class GameplayActivity extends AppCompatActivity implements GameEngine.Ga
 
         tvLevelTitle = findViewById(R.id.tv_game_level_title);
         tvWorldTitle = findViewById(R.id.tv_game_world_title);
-        tvFoundCount = findViewById(R.id.tv_game_found_count);
-        tvMistakesCount = findViewById(R.id.tv_game_mistakes_count);
         tvCoins = findViewById(R.id.tv_game_coins);
         gameView = findViewById(R.id.game_view);
+
+        slotViews = new ImageView[]{
+                findViewById(R.id.iv_slot_1),
+                findViewById(R.id.iv_slot_2),
+                findViewById(R.id.iv_slot_3),
+                findViewById(R.id.iv_slot_4),
+                findViewById(R.id.iv_slot_5)
+        };
+
+        heartViews = new ImageView[]{
+                findViewById(R.id.iv_heart_1),
+                findViewById(R.id.iv_heart_2),
+                findViewById(R.id.iv_heart_3)
+        };
 
         findViewById(R.id.btn_game_pause).setOnClickListener(v -> showPauseDialog());
         findViewById(R.id.btn_game_hint).setOnClickListener(v -> handleHintClick());
@@ -108,9 +122,53 @@ public class GameplayActivity extends AppCompatActivity implements GameEngine.Ga
     }
 
     private void updateUIStatus() {
-        if (gameEngine != null && levelConfig != null) {
-            tvFoundCount.setText("Found: " + gameEngine.getFoundCount() + " / " + levelConfig.differenceCount);
-            tvMistakesCount.setText("Mistakes: " + gameEngine.getMistakesCount() + " / 3");
+        if (gameEngine == null || levelConfig == null) return;
+
+        int found = gameEngine.getFoundCount();
+        int mistakes = gameEngine.getMistakesCount();
+        int remainingLives = Math.max(0, 3 - mistakes);
+
+        // Update 5 Difference Slots
+        if (slotViews != null) {
+            for (int i = 0; i < slotViews.length; i++) {
+                ImageView slot = slotViews[i];
+                if (slot == null) continue;
+                if (i < found) {
+                    if (slot.getTag() == null || !slot.getTag().equals("discovered")) {
+                        slot.setTag("discovered");
+                        slot.setBackgroundResource(R.drawable.slot_discovered);
+                        slot.setImageResource(R.drawable.ic_check);
+                        slot.animate().scaleX(1.2f).scaleY(1.2f).setDuration(150).withEndAction(() -> {
+                            slot.animate().scaleX(1.0f).scaleY(1.0f).setDuration(150).start();
+                        }).start();
+                    }
+                } else {
+                    slot.setTag("undiscovered");
+                    slot.setBackgroundResource(R.drawable.slot_undiscovered);
+                    slot.setImageResource(R.drawable.ic_question);
+                }
+            }
+        }
+
+        // Update 3 Heart Lives
+        if (heartViews != null) {
+            for (int i = 0; i < heartViews.length; i++) {
+                ImageView heart = heartViews[i];
+                if (heart == null) continue;
+                if (i < remainingLives) {
+                    heart.setImageResource(R.drawable.ic_heart);
+                } else {
+                    if (heart.getTag() == null || !heart.getTag().equals("lost")) {
+                        heart.setTag("lost");
+                        heart.animate().scaleX(0.7f).scaleY(0.7f).alpha(0.5f).setDuration(200).withEndAction(() -> {
+                            heart.setImageResource(R.drawable.ic_heart_empty);
+                            heart.setAlpha(1.0f);
+                            heart.setScaleX(1.0f);
+                            heart.setScaleY(1.0f);
+                        }).start();
+                    }
+                }
+            }
         }
     }
 

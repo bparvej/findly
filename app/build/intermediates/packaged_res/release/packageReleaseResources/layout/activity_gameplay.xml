@@ -6,22 +6,21 @@
     android:orientation="vertical"
     android:background="@color/bg_fantasy_bottom">
 
-    <!-- Top Gameplay Status Bar -->
+    <!-- Gaming Header HUD -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:background="@color/primary_dark"
         android:gravity="center_vertical"
-        android:padding="12dp">
+        android:padding="8dp">
 
         <ImageButton
             android:id="@+id/btn_game_pause"
             android:layout_width="44dp"
             android:layout_height="44dp"
             android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@android:drawable/ic_media_pause"
-            app:tint="@color/text_light"
+            android:src="@drawable/ic_pause"
             android:contentDescription="Pause" />
 
         <LinearLayout
@@ -49,34 +48,126 @@
                 android:textSize="12sp" />
         </LinearLayout>
 
-        <TextView
-            android:id="@+id/tv_game_found_count"
+        <!-- 3 Heart Lives Container -->
+        <LinearLayout
+            android:id="@+id/container_hearts"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:orientation="horizontal"
             android:layout_marginEnd="12dp"
-            android:text="Found: 0/5"
-            android:textColor="@color/circle_correct"
-            android:textSize="14sp"
-            android:textStyle="bold" />
+            android:gravity="center_vertical">
 
-        <TextView
-            android:id="@+id/tv_game_mistakes_count"
+            <ImageView
+                android:id="@+id/iv_heart_1"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginEnd="2dp"
+                android:src="@drawable/ic_heart" />
+
+            <ImageView
+                android:id="@+id/iv_heart_2"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginEnd="2dp"
+                android:src="@drawable/ic_heart" />
+
+            <ImageView
+                android:id="@+id/iv_heart_3"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_heart" />
+        </LinearLayout>
+
+        <!-- Gold Coin Badge -->
+        <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="12dp"
-            android:text="Mistakes: 0/3"
-            android:textColor="@color/circle_wrong"
-            android:textSize="14sp"
-            android:textStyle="bold" />
+            android:orientation="horizontal"
+            android:background="@drawable/bg_badge_gold"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:gravity="center_vertical">
 
-        <TextView
-            android:id="@+id/tv_game_coins"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="200"
-            android:textColor="@color/accent_gold"
-            android:textSize="16sp"
-            android:textStyle="bold" />
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_coin" />
+
+            <TextView
+                android:id="@+id/tv_game_coins"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="200"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- 5 Difference Progress Slots Bar -->
+    <LinearLayout
+        android:id="@+id/container_slots"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#151B4F"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <ImageView
+            android:id="@+id/iv_slot_1"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/slot_undiscovered"
+            android:src="@drawable/ic_question"
+            android:padding="6dp" />
+
+        <ImageView
+            android:id="@+id/iv_slot_2"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/slot_undiscovered"
+            android:src="@drawable/ic_question"
+            android:padding="6dp" />
+
+        <ImageView
+            android:id="@+id/iv_slot_3"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/slot_undiscovered"
+            android:src="@drawable/ic_question"
+            android:padding="6dp" />
+
+        <ImageView
+            android:id="@+id/iv_slot_4"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/slot_undiscovered"
+            android:src="@drawable/ic_question"
+            android:padding="6dp" />
+
+        <ImageView
+            android:id="@+id/iv_slot_5"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginLeft="6dp"
+            android:layout_marginRight="6dp"
+            android:background="@drawable/slot_undiscovered"
+            android:src="@drawable/ic_question"
+            android:padding="6dp" />
 
     </LinearLayout>
 
@@ -98,15 +189,15 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_game_hint"
-            android:layout_width="wrap_content"
-            android:layout_height="52dp"
-            android:text="Hint (50)"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:text="HINT (50)"
             android:textColor="@color/text_primary"
-            android:textSize="16sp"
+            android:textSize="18sp"
             android:textStyle="bold"
-            app:backgroundTint="@color/accent_gold"
-            app:cornerRadius="16dp"
-            app:icon="@android:drawable/ic_menu_help"
+            app:backgroundTint="@null"
+            android:background="@drawable/btn_gold_3d"
+            app:icon="@drawable/ic_hint"
             app:iconTint="@color/text_primary" />
 
     </LinearLayout>

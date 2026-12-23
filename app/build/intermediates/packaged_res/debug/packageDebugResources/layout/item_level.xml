@@ -5,7 +5,7 @@
     android:layout_height="wrap_content"
     android:layout_margin="6dp"
     app:cardBackgroundColor="@color/primary"
-    app:cardCornerRadius="16dp"
+    app:cardCornerRadius="18dp"
     app:cardElevation="4dp">
 
     <LinearLayout
@@ -13,7 +13,7 @@
         android:layout_height="96dp"
         android:orientation="vertical"
         android:gravity="center"
-        android:padding="8dp">
+        android:padding="6dp">
 
         <TextView
             android:id="@+id/tv_level_number"
@@ -21,17 +21,17 @@
             android:layout_height="wrap_content"
             android:text="1"
             android:textColor="@color/accent_gold"
-            android:textSize="24sp"
+            android:textSize="22sp"
             android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tv_level_stars"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="2dp"
             android:text="★★★"
             android:textColor="@color/accent_gold"
-            android:textSize="16sp" />
+            android:textSize="14sp" />
 
         <TextView
             android:id="@+id/tv_level_status"

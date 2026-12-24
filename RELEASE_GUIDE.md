@@ -8,8 +8,8 @@ This document provides complete instructions for publishing **Findly – Find th
 
 - **App Name**: Findly – Find the Difference
 - **Package Name**: `com.bparvej.findly`
-- **Version Code**: `100` *(Increased to prevent Play Console version shadowing)*
-- **Version Name**: `1.0.3`
+- **Version Code**: `101` *(Incremental version code for Play Store release)*
+- **Version Name**: `1.0.4`
 - **Minimum SDK**: API 24 (Android 7.0)
 - **Target SDK**: API 36 (Android 16 / Latest Security Standard)
 - **Category**: Games > Puzzle / Casual
@@ -109,11 +109,11 @@ Sharpen your observation skills and join the adventure today with Findly!
 1. In Play Console left menu, navigate to **Release > Production**.
 2. Click **Create new release**.
 3. Drag & drop [`app-release.aab`](file:///F:/repo/findly/app/build/outputs/bundle/release/app-release.aab).
-4. Enter Release Name: `1.0.3 (Version 100)`.
+4. Enter Release Name: `1.0.4 (Version 101)`.
 5. Enter Release Notes:
    ```
-   Version 1.0.3 (versionCode 100):
-   - Version code updated to 100 to eliminate Play Console version shadowing
+   Version 1.0.4 (versionCode 101):
+   - Incremental version release for Google Play Store submission
    - Target API 36 compliance for latest security and performance standards
    - 100 playable fantasy levels across 6 worlds
    - Daily Challenge mode with streak rewards
@@ -125,12 +125,12 @@ Sharpen your observation skills and join the adventure today with Findly!
 
 ## 🔄 4. How to Build Future Updates
 
-When releasing version `1.0.4` (versionCode `101`):
+When releasing version `1.0.5` (versionCode `102`):
 
 1. Open [`app/build.gradle`](file:///F:/repo/findly/app/build.gradle) and update:
    ```groovy
-   versionCode 101
-   versionName "1.0.4"
+   versionCode 102
+   versionName "1.0.5"
    ```
 2. Build new signed AAB in terminal:
    ```bash

@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 77,
+  "worldId": 5,
+  "title": "Adventure Island",
+  "imageLeft": "level_077_original",
+  "imageRight": "level_077_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.54, "y": 0.27, "radius": 0.05 },
+    { "id": 2, "x": 0.76, "y": 0.39, "radius": 0.05 },
+    { "id": 3, "x": 0.63, "y": 0.86, "radius": 0.05 },
+    { "id": 4, "x": 0.78, "y": 0.52, "radius": 0.05 },
+    { "id": 5, "x": 0.39, "y": 0.92, "radius": 0.05 }
+  ]
+}

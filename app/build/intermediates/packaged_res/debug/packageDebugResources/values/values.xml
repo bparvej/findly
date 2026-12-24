@@ -9,6 +9,7 @@
     <color name="circle_correct">#00E676</color>
     <color name="circle_hint">#FFEA00</color>
     <color name="circle_wrong">#FF1744</color>
+    <color name="ic_launcher_background">#2D7EA8</color>
     <color name="primary">#4A90E2</color>
     <color name="primary_dark">#2C5282</color>
     <color name="primary_light">#7EB6FF</color>

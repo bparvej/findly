@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 930,
+  "worldId": 1,
+  "title": "Daily Challenge #30",
+  "imageLeft": "daily_030_original",
+  "imageRight": "daily_030_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.35, "y": 0.55, "radius": 0.05 },
+    { "id": 2, "x": 0.6, "y": 0.7, "radius": 0.05 },
+    { "id": 3, "x": 0.5, "y": 0.8, "radius": 0.05 },
+    { "id": 4, "x": 0.85, "y": 0.35, "radius": 0.05 },
+    { "id": 5, "x": 0.2, "y": 0.8, "radius": 0.05 }
+  ]
+}

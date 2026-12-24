@@ -57,12 +57,12 @@ public class SoundManager {
 
     public void playCorrectSound() {
         playSound(soundCorrect);
-        vibrate(50);
+        vibrate(60);
     }
 
     public void playWrongSound() {
         playSound(soundWrong);
-        vibrate(150);
+        vibrateWrongPattern();
     }
 
     public void playHintSound() {
@@ -128,6 +128,22 @@ public class SoundManager {
                 vibrator.vibrate(VibrationEffect.createOneShot(durationMs, VibrationEffect.DEFAULT_AMPLITUDE));
             } else {
                 vibrator.vibrate(durationMs);
+            }
+        }
+    }
+
+    private void vibrateWrongPattern() {
+        if (!settingsManager.isVibrationEnabled()) {
+            return;
+        }
+        Vibrator vibrator = (Vibrator) context.getSystemService(Context.VIBRATOR_SERVICE);
+        if (vibrator != null && vibrator.hasVibrator()) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                long[] timings = new long[]{0, 80, 40, 120};
+                int[] amplitudes = new int[]{0, VibrationEffect.DEFAULT_AMPLITUDE, 0, VibrationEffect.DEFAULT_AMPLITUDE};
+                vibrator.vibrate(VibrationEffect.createWaveform(timings, amplitudes, -1));
+            } else {
+                vibrator.vibrate(new long[]{0, 80, 40, 120}, -1);
             }
         }
     }

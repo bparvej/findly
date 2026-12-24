@@ -87,6 +87,26 @@ public class GameView extends View {
         this.wrongTapNormX = normX;
         this.wrongTapNormY = normY;
         this.wrongTapTime = SystemClock.uptimeMillis();
+
+        // Screen Shake Animation on Wrong Selection
+        this.animate()
+                .translationX(24f)
+                .setDuration(40)
+                .withEndAction(() -> this.animate()
+                        .translationX(-24f)
+                        .setDuration(40)
+                        .withEndAction(() -> this.animate()
+                                .translationX(12f)
+                                .setDuration(40)
+                                .withEndAction(() -> this.animate()
+                                        .translationX(-12f)
+                                        .setDuration(40)
+                                        .withEndAction(() -> this.setTranslationX(0f))
+                                        .start())
+                                .start())
+                        .start())
+                .start();
+
         invalidate();
     }
 

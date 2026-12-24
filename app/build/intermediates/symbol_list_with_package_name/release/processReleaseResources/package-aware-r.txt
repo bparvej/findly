@@ -1437,6 +1437,7 @@ color foreground_material_dark
 color foreground_material_light
 color highlighted_text_material_dark
 color highlighted_text_material_light
+color ic_launcher_background
 color m3_appbar_overlay_color
 color m3_assist_chip_icon_tint_color
 color m3_assist_chip_stroke_color
@@ -3029,8 +3030,10 @@ drawable ic_heart_empty
 drawable ic_hint
 drawable ic_keyboard_black_24dp
 drawable ic_launcher_background
+drawable ic_launcher_findly_foreground
 drawable ic_launcher_foreground
 drawable ic_lock
+drawable ic_logo
 drawable ic_m3_chip_check
 drawable ic_m3_chip_checked_circle
 drawable ic_m3_chip_close

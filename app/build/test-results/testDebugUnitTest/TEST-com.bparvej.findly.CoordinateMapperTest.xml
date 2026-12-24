@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.bparvej.findly.CoordinateMapperTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-23T07:54:33" hostname="DESKTOP-NFP59FO" time="0.001">
+<testsuite name="com.bparvej.findly.CoordinateMapperTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T12:42:36" hostname="DESKTOP-NFP59FO" time="0.001">
   <properties/>
   <testcase name="testNormalizedToView" classname="com.bparvej.findly.CoordinateMapperTest" time="0.0"/>
-  <testcase name="testViewToNormalizedOutOfBounds" classname="com.bparvej.findly.CoordinateMapperTest" time="0.001"/>
+  <testcase name="testViewToNormalizedOutOfBounds" classname="com.bparvej.findly.CoordinateMapperTest" time="0.0"/>
   <testcase name="testViewToNormalizedInsideBounds" classname="com.bparvej.findly.CoordinateMapperTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>

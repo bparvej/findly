@@ -9,6 +9,7 @@ color card_surface
 color circle_correct
 color circle_hint
 color circle_wrong
+color ic_launcher_background
 color primary
 color primary_dark
 color primary_light
@@ -31,8 +32,10 @@ drawable ic_heart
 drawable ic_heart_empty
 drawable ic_hint
 drawable ic_launcher_background
+drawable ic_launcher_findly_foreground
 drawable ic_launcher_foreground
 drawable ic_lock
+drawable ic_logo
 drawable ic_mascot
 drawable ic_pause
 drawable ic_question

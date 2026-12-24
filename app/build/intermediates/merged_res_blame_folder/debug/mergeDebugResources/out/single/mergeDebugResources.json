@@ -1,7 +1,15 @@
 [
     {
-        "merged": "com.bparvej.findly.app-debug-35:/layout_activity_gameplay.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/layout/activity_gameplay.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-mdpi\\ic_launcher.png"
     },
     {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_launcher_foreground.xml.flat",
@@ -12,151 +20,207 @@
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\dialog_game_over.xml"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_mascot.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_mascot.xml"
-    },
-    {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_dialog_level_complete.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\dialog_level_complete.xml"
     },
     {
-        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
-        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-anydpi-v26\\ic_launcher.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/layout_fragment_home.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/layout/fragment_home.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/layout_dialog_pause.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/layout/dialog_pause.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_pause.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_pause.xml"
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-xxxhdpi/ic_launcher_round.png"
     },
     {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_activity_gameplay.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\activity_gameplay.xml"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_btn_gold_3d.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/btn_gold_3d.xml"
+        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_logo.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/drawable/ic_logo.png"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_coin.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_coin.xml"
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-xhdpi/ic_launcher.png"
     },
     {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_dialog_pause.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\dialog_pause.xml"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_heart_empty.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_heart_empty.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_star.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_star.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-xhdpi/ic_launcher_round.png"
     },
     {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_fragment_level_selection.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\fragment_level_selection.xml"
     },
     {
-        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\menu_bottom_nav_menu.xml.flat",
-        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\menu\\bottom_nav_menu.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_logo.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_logo.png"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_star.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_star.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_slot_undiscovered.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\slot_undiscovered.xml"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/layout_item_level.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/layout/item_level.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-xxxhdpi\\ic_launcher.png"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_slot_undiscovered.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/slot_undiscovered.xml"
-    },
-    {
-        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_fragment_world_selection.xml.flat",
-        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\fragment_world_selection.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_star_empty.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_star_empty.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/layout_dialog_level_complete.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/layout/dialog_level_complete.xml"
-    },
-    {
-        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_item_world.xml.flat",
-        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\item_world.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_slot_discovered.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/slot_discovered.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_heart.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_heart.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_coin.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_coin.xml"
     },
     {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_activity_main.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\activity_main.xml"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/layout_item_world.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/layout/item_world.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_bg_badge_dark.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\bg_badge_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-xxhdpi\\ic_launcher_round.png"
     },
     {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_item_level.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\item_level.xml"
     },
     {
-        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_launcher_background.xml.flat",
-        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_launcher_background.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_question.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_question.xml"
-    },
-    {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_fragment_settings.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\fragment_settings.xml"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_hint.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_hint.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_launcher_findly_foreground.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_launcher_findly_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_slot_discovered.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\slot_discovered.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_heart_empty.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_heart_empty.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_hint.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_hint.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_mascot.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_mascot.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_bg_badge_gold.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\bg_badge_gold.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_heart.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_heart.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_question.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_question.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_fragment_world_selection.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\fragment_world_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_btn_gold_3d.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\btn_gold_3d.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_item_world.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\item_world.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-xxhdpi/ic_launcher.png"
     },
     {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_lock.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_lock.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-mdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_bg_badge_gold.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/bg_badge_gold.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_bg_badge_dark.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/bg_badge_dark.xml"
-    },
-    {
-        "merged": "com.bparvej.findly.app-debug-35:/layout_dialog_game_over.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/layout/dialog_game_over.xml"
+        "merged": "com.bparvej.findly.app-debug-35:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.bparvej.findly.app-main-37:/mipmap-hdpi/ic_launcher.png"
     },
     {
         "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_activity_daily_challenge.xml.flat",
         "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\activity_daily_challenge.xml"
     },
     {
-        "merged": "com.bparvej.findly.app-debug-35:/drawable_ic_check.xml.flat",
-        "source": "com.bparvej.findly.app-main-37:/drawable/ic_check.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-xxxhdpi\\ic_launcher_round.png"
     },
     {
-        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\layout_fragment_home.xml.flat",
-        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\layout\\fragment_home.xml"
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_pause.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_pause.xml"
+    },
+    {
+        "merged": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-debug-35:\\drawable_ic_star_empty.xml.flat",
+        "source": "C:\\Users\\bParvej\\.gradle\\daemon\\8.11.1\\com.bparvej.findly.app-main-37:\\drawable\\ic_star_empty.xml"
     }
 ]

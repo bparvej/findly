@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 921,
+  "worldId": 1,
+  "title": "Daily Challenge #21",
+  "imageLeft": "daily_021_original",
+  "imageRight": "daily_021_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.35, "y": 0.54, "radius": 0.05 },
+    { "id": 2, "x": 0.81, "y": 0.73, "radius": 0.05 },
+    { "id": 3, "x": 0.77, "y": 0.89, "radius": 0.05 },
+    { "id": 4, "x": 0.78, "y": 0.44, "radius": 0.05 },
+    { "id": 5, "x": 0.16, "y": 0.92, "radius": 0.05 }
+  ]
+}

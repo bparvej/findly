@@ -1,0 +1,4 @@
+#Thu Dec 24 19:24:18 BDT 2026
+base.0=F\:\\repo\\findly\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

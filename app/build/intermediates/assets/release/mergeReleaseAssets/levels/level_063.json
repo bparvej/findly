@@ -1,0 +1,15 @@
+﻿{
+  "levelId": 63,
+  "worldId": 4,
+  "title": "Underwater World",
+  "imageLeft": "level_063_original",
+  "imageRight": "level_063_modified",
+  "differenceCount": 5,
+  "differences": [
+    { "id": 1, "x": 0.56, "y": 0.33, "radius": 0.05 },
+    { "id": 2, "x": 0.69, "y": 0.71, "radius": 0.05 },
+    { "id": 3, "x": 0.72, "y": 0.89, "radius": 0.05 },
+    { "id": 4, "x": 0.72, "y": 0.18, "radius": 0.05 },
+    { "id": 5, "x": 0.31, "y": 0.78, "radius": 0.05 }
+  ]
+}
